@@ -8,7 +8,6 @@ Please make sure follow the next step to install the project
     2.2 Step 2
 3.- Execute the next command
    
-    '
     3.1 npm my-package`
     3.2 npm install`
-    '
+    
