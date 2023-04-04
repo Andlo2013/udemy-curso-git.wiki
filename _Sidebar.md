@@ -1,6 +1,7 @@
 [Inicio]
 
 [Instalación](Install)
+
 [Acerca de]
 
 [Inicio]:Home
